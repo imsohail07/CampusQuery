@@ -1,8 +1,8 @@
-# CampusQuery AI 🎓
+# CampusQuery 🎓
 
 **A Dataset-Grounded Retrieval-Augmented Generation (RAG) Chatbot**
 
-CampusQuery AI is a Retrieval-Augmented Generation (RAG) application that answers university-related questions using a predefined FAQ dataset. It combines semantic search with a Large Language Model (LLM) to generate concise, context-grounded responses with supporting source records.
+CampusQuery is a Retrieval-Augmented Generation (RAG) application that answers university-related questions using a predefined FAQ dataset. It combines semantic search with a Large Language Model (LLM) to generate concise, context-grounded responses with supporting source records.
 
 The application is built using Python, Sentence Transformers, FAISS, Groq and Streamlit.
 
@@ -256,7 +256,7 @@ The evaluation dashboard is a smoke test, not a comprehensive benchmark of factu
 
 ## Deployment
 
-CampusQuery AI is deployed using **Streamlit Community Cloud**.
+CampusQuery is deployed using **Streamlit Community Cloud**.
 
 The deployment uses:
 
