@@ -1,0 +1,909 @@
+{
+  "schema_version": 1,
+  "metric": "inner_product_on_l2_normalized_vectors",
+  "dimension": 384,
+  "count": 100,
+  "fingerprint": "ad6ce0fc5158616506873cc58039412aa04e4959e74cf6a423c127c4f1ecd23d",
+  "documents": [
+    {
+      "vector_id": 0,
+      "record_id": "ADM001",
+      "category": "Admissions",
+      "question": "What are the undergraduate admission routes?",
+      "answer": "Applicants may apply through the institute's entrance assessment, a recognized national engineering entrance score, or an eligible transfer pathway. Each route is subject to document verification and seat availability.",
+      "keywords": "undergraduate; admission routes; entrance assessment",
+      "page_content": "Category: Admissions\nQuestion: What are the undergraduate admission routes?\nAnswer: Applicants may apply through the institute's entrance assessment, a recognized national engineering entrance score, or an eligible transfer pathway. Each route is subject to document verification and seat availability.\nKeywords: undergraduate; admission routes; entrance assessment"
+    },
+    {
+      "vector_id": 1,
+      "record_id": "ADM002",
+      "category": "Admissions",
+      "question": "What is the minimum age for undergraduate applicants?",
+      "answer": "Applicants must be at least 17 years old on or before 31 December of the year in which the academic session begins. The admissions office may request age proof.",
+      "keywords": "age; undergraduate; eligibility",
+      "page_content": "Category: Admissions\nQuestion: What is the minimum age for undergraduate applicants?\nAnswer: Applicants must be at least 17 years old on or before 31 December of the year in which the academic session begins. The admissions office may request age proof.\nKeywords: age; undergraduate; eligibility"
+    },
+    {
+      "vector_id": 2,
+      "record_id": "ADM003",
+      "category": "Admissions",
+      "question": "Which documents are required during admission?",
+      "answer": "The standard checklist includes the Class 10 certificate, Class 12 or equivalent marksheet, government-issued photo identification, recent photograph, entrance-score document when applicable, and transfer or migration certificate when required.",
+      "keywords": "documents; admission; certificates",
+      "page_content": "Category: Admissions\nQuestion: Which documents are required during admission?\nAnswer: The standard checklist includes the Class 10 certificate, Class 12 or equivalent marksheet, government-issued photo identification, recent photograph, entrance-score document when applicable, and transfer or migration certificate when required.\nKeywords: documents; admission; certificates"
+    },
+    {
+      "vector_id": 3,
+      "record_id": "ADM004",
+      "category": "Admissions",
+      "question": "Can an applicant submit predicted Class 12 results?",
+      "answer": "An applicant awaiting final results may submit the latest available marksheet for provisional review. Final admission remains conditional on submission of the official qualifying marksheet by the deadline in the offer letter.",
+      "keywords": "predicted results; provisional admission; marksheet",
+      "page_content": "Category: Admissions\nQuestion: Can an applicant submit predicted Class 12 results?\nAnswer: An applicant awaiting final results may submit the latest available marksheet for provisional review. Final admission remains conditional on submission of the official qualifying marksheet by the deadline in the offer letter.\nKeywords: predicted results; provisional admission; marksheet"
+    },
+    {
+      "vector_id": 4,
+      "record_id": "ADM005",
+      "category": "Admissions",
+      "question": "How can I check my application status?",
+      "answer": "Applicants can sign in to the Northstar admissions portal and open the Application Status section. Status questions can also be sent to admissions@northstar.example using the application reference number.",
+      "keywords": "application status; portal; admissions email",
+      "page_content": "Category: Admissions\nQuestion: How can I check my application status?\nAnswer: Applicants can sign in to the Northstar admissions portal and open the Application Status section. Status questions can also be sent to admissions@northstar.example using the application reference number.\nKeywords: application status; portal; admissions email"
+    },
+    {
+      "vector_id": 5,
+      "record_id": "ADM006",
+      "category": "Admissions",
+      "question": "Does Northstar offer lateral entry?",
+      "answer": "Yes. Eligible diploma holders may apply for selected undergraduate programmes through the lateral-entry route. Programme availability and credit mapping are assessed individually by the admissions committee.",
+      "keywords": "lateral entry; diploma; credit mapping",
+      "page_content": "Category: Admissions\nQuestion: Does Northstar offer lateral entry?\nAnswer: Yes. Eligible diploma holders may apply for selected undergraduate programmes through the lateral-entry route. Programme availability and credit mapping are assessed individually by the admissions committee.\nKeywords: lateral entry; diploma; credit mapping"
+    },
+    {
+      "vector_id": 6,
+      "record_id": "ADM007",
+      "category": "Admissions",
+      "question": "Can I change my selected programme after submitting the application?",
+      "answer": "A programme-change request may be submitted once before the application deadline through the admissions portal. Changes are subject to eligibility, seat availability, and approval by the admissions office.",
+      "keywords": "programme change; application; deadline",
+      "page_content": "Category: Admissions\nQuestion: Can I change my selected programme after submitting the application?\nAnswer: A programme-change request may be submitted once before the application deadline through the admissions portal. Changes are subject to eligibility, seat availability, and approval by the admissions office.\nKeywords: programme change; application; deadline"
+    },
+    {
+      "vector_id": 7,
+      "record_id": "ADM008",
+      "category": "Admissions",
+      "question": "Are international qualifications accepted?",
+      "answer": "International school qualifications are considered when they are recognized as equivalent to the required national qualification. Applicants must provide transcripts and, when requested, an equivalence certificate.",
+      "keywords": "international qualifications; equivalence; transcripts",
+      "page_content": "Category: Admissions\nQuestion: Are international qualifications accepted?\nAnswer: International school qualifications are considered when they are recognized as equivalent to the required national qualification. Applicants must provide transcripts and, when requested, an equivalence certificate.\nKeywords: international qualifications; equivalence; transcripts"
+    },
+    {
+      "vector_id": 8,
+      "record_id": "ADM009",
+      "category": "Admissions",
+      "question": "Is admission guaranteed after taking the entrance assessment?",
+      "answer": "No. Taking the entrance assessment does not guarantee admission. Offers depend on eligibility, assessment performance, programme capacity, document verification, and the published selection process.",
+      "keywords": "entrance assessment; selection; admission guarantee",
+      "page_content": "Category: Admissions\nQuestion: Is admission guaranteed after taking the entrance assessment?\nAnswer: No. Taking the entrance assessment does not guarantee admission. Offers depend on eligibility, assessment performance, programme capacity, document verification, and the published selection process.\nKeywords: entrance assessment; selection; admission guarantee"
+    },
+    {
+      "vector_id": 9,
+      "record_id": "ADM010",
+      "category": "Admissions",
+      "question": "Where can I ask a question about my application?",
+      "answer": "Applicants can contact the Admissions Office at admissions@northstar.example or visit the Admissions Help Desk in the Administration Building on working days.",
+      "keywords": "admissions contact; help desk; email",
+      "page_content": "Category: Admissions\nQuestion: Where can I ask a question about my application?\nAnswer: Applicants can contact the Admissions Office at admissions@northstar.example or visit the Admissions Help Desk in the Administration Building on working days.\nKeywords: admissions contact; help desk; email"
+    },
+    {
+      "vector_id": 10,
+      "record_id": "ACA001",
+      "category": "Academics",
+      "question": "How is the academic year divided?",
+      "answer": "The academic year is divided into two regular semesters: Autumn and Spring. Some programmes may offer a short summer term for approved courses or academic recovery.",
+      "keywords": "academic year; semesters; calendar",
+      "page_content": "Category: Academics\nQuestion: How is the academic year divided?\nAnswer: The academic year is divided into two regular semesters: Autumn and Spring. Some programmes may offer a short summer term for approved courses or academic recovery.\nKeywords: academic year; semesters; calendar"
+    },
+    {
+      "vector_id": 11,
+      "record_id": "ACA002",
+      "category": "Academics",
+      "question": "How many credits are required to complete a standard four-year bachelor's degree?",
+      "answer": "A standard four-year bachelor's programme at Northstar requires 160 credits, subject to the curriculum and programme regulations applicable to the student's admission year.",
+      "keywords": "degree credits; 160; bachelor's",
+      "page_content": "Category: Academics\nQuestion: How many credits are required to complete a standard four-year bachelor's degree?\nAnswer: A standard four-year bachelor's programme at Northstar requires 160 credits, subject to the curriculum and programme regulations applicable to the student's admission year.\nKeywords: degree credits; 160; bachelor's"
+    },
+    {
+      "vector_id": 12,
+      "record_id": "ACA003",
+      "category": "Academics",
+      "question": "Where can students find the course timetable?",
+      "answer": "The current timetable is published in the student portal under Academics, then Timetable. Departments may also share approved changes through the official student email system.",
+      "keywords": "timetable; student portal; academics",
+      "page_content": "Category: Academics\nQuestion: Where can students find the course timetable?\nAnswer: The current timetable is published in the student portal under Academics, then Timetable. Departments may also share approved changes through the official student email system.\nKeywords: timetable; student portal; academics"
+    },
+    {
+      "vector_id": 13,
+      "record_id": "ACA004",
+      "category": "Academics",
+      "question": "Can students register for an elective outside their department?",
+      "answer": "Students may request an open elective offered by another department if they meet its prerequisites and seats are available. The academic advisor must approve the registration before the add-drop deadline.",
+      "keywords": "open elective; registration; prerequisites",
+      "page_content": "Category: Academics\nQuestion: Can students register for an elective outside their department?\nAnswer: Students may request an open elective offered by another department if they meet its prerequisites and seats are available. The academic advisor must approve the registration before the add-drop deadline.\nKeywords: open elective; registration; prerequisites"
+    },
+    {
+      "vector_id": 14,
+      "record_id": "ACA005",
+      "category": "Academics",
+      "question": "What is the add-drop period?",
+      "answer": "The add-drop period is the first five working days of a semester. Students may add or drop eligible courses in the portal during this period, subject to programme rules and seat availability.",
+      "keywords": "add drop; five working days; course registration",
+      "page_content": "Category: Academics\nQuestion: What is the add-drop period?\nAnswer: The add-drop period is the first five working days of a semester. Students may add or drop eligible courses in the portal during this period, subject to programme rules and seat availability.\nKeywords: add drop; five working days; course registration"
+    },
+    {
+      "vector_id": 15,
+      "record_id": "ACA006",
+      "category": "Academics",
+      "question": "How can a student obtain an academic transcript?",
+      "answer": "Students can request an official transcript through the student portal under Academic Records. The request is processed after applicable dues and identity checks are completed.",
+      "keywords": "transcript; academic records; portal",
+      "page_content": "Category: Academics\nQuestion: How can a student obtain an academic transcript?\nAnswer: Students can request an official transcript through the student portal under Academic Records. The request is processed after applicable dues and identity checks are completed.\nKeywords: transcript; academic records; portal"
+    },
+    {
+      "vector_id": 16,
+      "record_id": "ACA007",
+      "category": "Academics",
+      "question": "Are classes conducted on Saturdays?",
+      "answer": "Regular teaching is normally scheduled Monday through Friday. Saturday sessions may be announced for make-up classes, examinations, workshops, or approved academic events.",
+      "keywords": "Saturday classes; teaching schedule",
+      "page_content": "Category: Academics\nQuestion: Are classes conducted on Saturdays?\nAnswer: Regular teaching is normally scheduled Monday through Friday. Saturday sessions may be announced for make-up classes, examinations, workshops, or approved academic events.\nKeywords: Saturday classes; teaching schedule"
+    },
+    {
+      "vector_id": 17,
+      "record_id": "ACA008",
+      "category": "Academics",
+      "question": "Can a student take a course again to improve a grade?",
+      "answer": "A student may repeat an eligible course under the academic regulations for their admission year. The transcript records the attempts, and the applicable grade-calculation rule is defined by those regulations.",
+      "keywords": "repeat course; grade improvement; regulations",
+      "page_content": "Category: Academics\nQuestion: Can a student take a course again to improve a grade?\nAnswer: A student may repeat an eligible course under the academic regulations for their admission year. The transcript records the attempts, and the applicable grade-calculation rule is defined by those regulations.\nKeywords: repeat course; grade improvement; regulations"
+    },
+    {
+      "vector_id": 18,
+      "record_id": "ACA009",
+      "category": "Academics",
+      "question": "Who approves a change of academic advisor?",
+      "answer": "The Head of Department or the department's designated academic coordinator approves advisor changes after reviewing the student's written request and the department's workload.",
+      "keywords": "academic advisor; change; department",
+      "page_content": "Category: Academics\nQuestion: Who approves a change of academic advisor?\nAnswer: The Head of Department or the department's designated academic coordinator approves advisor changes after reviewing the student's written request and the department's workload.\nKeywords: academic advisor; change; department"
+    },
+    {
+      "vector_id": 19,
+      "record_id": "ACA010",
+      "category": "Academics",
+      "question": "Where are official academic calendar updates announced?",
+      "answer": "Official calendar updates are posted in the student portal under Notices and sent to students' institute email addresses. Departmental messages are supplementary and do not replace official notices.",
+      "keywords": "academic calendar; notices; email",
+      "page_content": "Category: Academics\nQuestion: Where are official academic calendar updates announced?\nAnswer: Official calendar updates are posted in the student portal under Notices and sent to students' institute email addresses. Departmental messages are supplementary and do not replace official notices.\nKeywords: academic calendar; notices; email"
+    },
+    {
+      "vector_id": 20,
+      "record_id": "FEE001",
+      "category": "Fees and Scholarships",
+      "question": "When are semester tuition fees due?",
+      "answer": "Semester tuition fees are due by the date shown on the student's fee statement in the student portal. The institute does not use one universal due date for every programme and cohort.",
+      "keywords": "tuition fees; due date; fee statement",
+      "page_content": "Category: Fees and Scholarships\nQuestion: When are semester tuition fees due?\nAnswer: Semester tuition fees are due by the date shown on the student's fee statement in the student portal. The institute does not use one universal due date for every programme and cohort.\nKeywords: tuition fees; due date; fee statement"
+    },
+    {
+      "vector_id": 21,
+      "record_id": "FEE002",
+      "category": "Fees and Scholarships",
+      "question": "How can students pay their fees?",
+      "answer": "Students can pay through the secure payment gateway linked from the student portal. Available payment methods are displayed by the gateway at the time of payment.",
+      "keywords": "fee payment; payment gateway; portal",
+      "page_content": "Category: Fees and Scholarships\nQuestion: How can students pay their fees?\nAnswer: Students can pay through the secure payment gateway linked from the student portal. Available payment methods are displayed by the gateway at the time of payment.\nKeywords: fee payment; payment gateway; portal"
+    },
+    {
+      "vector_id": 22,
+      "record_id": "FEE003",
+      "category": "Fees and Scholarships",
+      "question": "Can tuition fees be paid in instalments?",
+      "answer": "An instalment request may be submitted to the Finance Office before the fee due date. Approval is case-specific and must be received in writing; submitting a request does not automatically extend the due date.",
+      "keywords": "instalments; finance office; fee extension",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Can tuition fees be paid in instalments?\nAnswer: An instalment request may be submitted to the Finance Office before the fee due date. Approval is case-specific and must be received in writing; submitting a request does not automatically extend the due date.\nKeywords: instalments; finance office; fee extension"
+    },
+    {
+      "vector_id": 23,
+      "record_id": "FEE004",
+      "category": "Fees and Scholarships",
+      "question": "What should I do if an online fee payment is debited but not updated?",
+      "answer": "Wait for the payment gateway's reconciliation period, then raise a ticket through the Finance Help section with the transaction reference and payment date. Do not make a duplicate payment unless Finance confirms that the first transaction failed.",
+      "keywords": "payment not updated; transaction; finance ticket",
+      "page_content": "Category: Fees and Scholarships\nQuestion: What should I do if an online fee payment is debited but not updated?\nAnswer: Wait for the payment gateway's reconciliation period, then raise a ticket through the Finance Help section with the transaction reference and payment date. Do not make a duplicate payment unless Finance confirms that the first transaction failed.\nKeywords: payment not updated; transaction; finance ticket"
+    },
+    {
+      "vector_id": 24,
+      "record_id": "FEE005",
+      "category": "Fees and Scholarships",
+      "question": "Are merit scholarships available?",
+      "answer": "Northstar offers a limited number of merit scholarships to eligible students based on the scholarship policy for their admission year. Criteria, award values, and renewal conditions are published in the annual scholarship notice.",
+      "keywords": "merit scholarship; eligibility; renewal",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Are merit scholarships available?\nAnswer: Northstar offers a limited number of merit scholarships to eligible students based on the scholarship policy for their admission year. Criteria, award values, and renewal conditions are published in the annual scholarship notice.\nKeywords: merit scholarship; eligibility; renewal"
+    },
+    {
+      "vector_id": 25,
+      "record_id": "FEE006",
+      "category": "Fees and Scholarships",
+      "question": "Can a scholarship be renewed every year?",
+      "answer": "Scholarship renewal is subject to the award's published conditions, which may include academic performance, minimum course completion, and conduct requirements. Students must review the terms attached to their award letter.",
+      "keywords": "scholarship renewal; academic performance; conditions",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Can a scholarship be renewed every year?\nAnswer: Scholarship renewal is subject to the award's published conditions, which may include academic performance, minimum course completion, and conduct requirements. Students must review the terms attached to their award letter.\nKeywords: scholarship renewal; academic performance; conditions"
+    },
+    {
+      "vector_id": 26,
+      "record_id": "FEE007",
+      "category": "Fees and Scholarships",
+      "question": "Who handles fee refunds?",
+      "answer": "The Finance Office processes eligible refunds under the institute's published refund schedule. Students must submit the refund request form and supporting payment details through the student portal.",
+      "keywords": "fee refund; finance office; refund schedule",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Who handles fee refunds?\nAnswer: The Finance Office processes eligible refunds under the institute's published refund schedule. Students must submit the refund request form and supporting payment details through the student portal.\nKeywords: fee refund; finance office; refund schedule"
+    },
+    {
+      "vector_id": 27,
+      "record_id": "FEE008",
+      "category": "Fees and Scholarships",
+      "question": "Does the institute provide education loans?",
+      "answer": "The institute does not issue education loans. The Student Support Office can provide an enrolment or fee certificate that a student may submit to a bank or lender.",
+      "keywords": "education loan; certificate; student support",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Does the institute provide education loans?\nAnswer: The institute does not issue education loans. The Student Support Office can provide an enrolment or fee certificate that a student may submit to a bank or lender.\nKeywords: education loan; certificate; student support"
+    },
+    {
+      "vector_id": 28,
+      "record_id": "FEE009",
+      "category": "Fees and Scholarships",
+      "question": "Where can I download a fee receipt?",
+      "answer": "A fee receipt can be downloaded from the student portal under Finance, then Payment History, after the payment has been reconciled.",
+      "keywords": "fee receipt; payment history; download",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Where can I download a fee receipt?\nAnswer: A fee receipt can be downloaded from the student portal under Finance, then Payment History, after the payment has been reconciled.\nKeywords: fee receipt; payment history; download"
+    },
+    {
+      "vector_id": 29,
+      "record_id": "FEE010",
+      "category": "Fees and Scholarships",
+      "question": "Are hostel charges included in tuition fees?",
+      "answer": "No. Hostel accommodation and dining charges are billed separately from tuition fees. The applicable amounts are listed in the annual residential-life fee schedule.",
+      "keywords": "hostel charges; tuition; dining",
+      "page_content": "Category: Fees and Scholarships\nQuestion: Are hostel charges included in tuition fees?\nAnswer: No. Hostel accommodation and dining charges are billed separately from tuition fees. The applicable amounts are listed in the annual residential-life fee schedule.\nKeywords: hostel charges; tuition; dining"
+    },
+    {
+      "vector_id": 30,
+      "record_id": "EXM001",
+      "category": "Examinations",
+      "question": "What is the minimum attendance requirement to sit for end-semester examinations?",
+      "answer": "Students must maintain at least 75 percent attendance in each course to be eligible for the regular end-semester examination, unless an officially approved exception applies under the academic regulations.",
+      "keywords": "attendance; 75 percent; examination eligibility",
+      "page_content": "Category: Examinations\nQuestion: What is the minimum attendance requirement to sit for end-semester examinations?\nAnswer: Students must maintain at least 75 percent attendance in each course to be eligible for the regular end-semester examination, unless an officially approved exception applies under the academic regulations.\nKeywords: attendance; 75 percent; examination eligibility"
+    },
+    {
+      "vector_id": 31,
+      "record_id": "EXM002",
+      "category": "Examinations",
+      "question": "How are course grades calculated?",
+      "answer": "Course grades are based on the assessment components and weightages published in the course syllabus. Components may include assignments, quizzes, laboratory work, mid-semester assessment, and end-semester examination.",
+      "keywords": "grades; assessment; syllabus",
+      "page_content": "Category: Examinations\nQuestion: How are course grades calculated?\nAnswer: Course grades are based on the assessment components and weightages published in the course syllabus. Components may include assignments, quizzes, laboratory work, mid-semester assessment, and end-semester examination.\nKeywords: grades; assessment; syllabus"
+    },
+    {
+      "vector_id": 32,
+      "record_id": "EXM003",
+      "category": "Examinations",
+      "question": "When is the examination timetable released?",
+      "answer": "The Examination Cell publishes the end-semester timetable in the student portal normally at least two weeks before the first scheduled examination. Students should check for revised notices.",
+      "keywords": "exam timetable; examination cell; schedule",
+      "page_content": "Category: Examinations\nQuestion: When is the examination timetable released?\nAnswer: The Examination Cell publishes the end-semester timetable in the student portal normally at least two weeks before the first scheduled examination. Students should check for revised notices.\nKeywords: exam timetable; examination cell; schedule"
+    },
+    {
+      "vector_id": 33,
+      "record_id": "EXM004",
+      "category": "Examinations",
+      "question": "How can a student apply for answer-script revaluation?",
+      "answer": "A student may submit a revaluation request through the examination portal within five working days of result publication and pay the applicable fee. The portal displays the current fee and eligible courses.",
+      "keywords": "revaluation; answer script; five working days",
+      "page_content": "Category: Examinations\nQuestion: How can a student apply for answer-script revaluation?\nAnswer: A student may submit a revaluation request through the examination portal within five working days of result publication and pay the applicable fee. The portal displays the current fee and eligible courses.\nKeywords: revaluation; answer script; five working days"
+    },
+    {
+      "vector_id": 34,
+      "record_id": "EXM005",
+      "category": "Examinations",
+      "question": "What happens if a student misses an examination due to illness?",
+      "answer": "The student must notify the Examination Cell and submit the prescribed medical documentation within three working days of the missed examination. Approval of any alternative assessment is subject to the examination regulations.",
+      "keywords": "missed exam; illness; medical documents",
+      "page_content": "Category: Examinations\nQuestion: What happens if a student misses an examination due to illness?\nAnswer: The student must notify the Examination Cell and submit the prescribed medical documentation within three working days of the missed examination. Approval of any alternative assessment is subject to the examination regulations.\nKeywords: missed exam; illness; medical documents"
+    },
+    {
+      "vector_id": 35,
+      "record_id": "EXM006",
+      "category": "Examinations",
+      "question": "Are calculators allowed in examinations?",
+      "answer": "Calculator permissions depend on the course and examination instructions. Students may use only calculator types explicitly permitted by the course instructor or Examination Cell.",
+      "keywords": "calculator; exam rules; permitted items",
+      "page_content": "Category: Examinations\nQuestion: Are calculators allowed in examinations?\nAnswer: Calculator permissions depend on the course and examination instructions. Students may use only calculator types explicitly permitted by the course instructor or Examination Cell.\nKeywords: calculator; exam rules; permitted items"
+    },
+    {
+      "vector_id": 36,
+      "record_id": "EXM007",
+      "category": "Examinations",
+      "question": "Where can students view examination results?",
+      "answer": "Results are published in the student portal under Examinations, then Results. Students receive an email notification when a result batch is released.",
+      "keywords": "exam results; portal; notification",
+      "page_content": "Category: Examinations\nQuestion: Where can students view examination results?\nAnswer: Results are published in the student portal under Examinations, then Results. Students receive an email notification when a result batch is released.\nKeywords: exam results; portal; notification"
+    },
+    {
+      "vector_id": 37,
+      "record_id": "EXM008",
+      "category": "Examinations",
+      "question": "Can a student request a duplicate grade card?",
+      "answer": "Yes. Students can request a duplicate grade card through the Examination Cell service request. Identity verification and the applicable administrative fee may be required.",
+      "keywords": "duplicate grade card; examination cell",
+      "page_content": "Category: Examinations\nQuestion: Can a student request a duplicate grade card?\nAnswer: Yes. Students can request a duplicate grade card through the Examination Cell service request. Identity verification and the applicable administrative fee may be required.\nKeywords: duplicate grade card; examination cell"
+    },
+    {
+      "vector_id": 38,
+      "record_id": "EXM009",
+      "category": "Examinations",
+      "question": "What identification is required in the examination hall?",
+      "answer": "Students must carry their valid Northstar student identity card. A temporary identity slip is accepted only when issued or authorized by the Examination Cell.",
+      "keywords": "exam hall; identity card; student ID",
+      "page_content": "Category: Examinations\nQuestion: What identification is required in the examination hall?\nAnswer: Students must carry their valid Northstar student identity card. A temporary identity slip is accepted only when issued or authorized by the Examination Cell.\nKeywords: exam hall; identity card; student ID"
+    },
+    {
+      "vector_id": 39,
+      "record_id": "EXM010",
+      "category": "Examinations",
+      "question": "What should a student do if there is an error in a published result?",
+      "answer": "The student should raise a result discrepancy ticket through the examination portal, identifying the course and the suspected error. The Examination Cell reviews the record and communicates the outcome.",
+      "keywords": "result discrepancy; correction; examination portal",
+      "page_content": "Category: Examinations\nQuestion: What should a student do if there is an error in a published result?\nAnswer: The student should raise a result discrepancy ticket through the examination portal, identifying the course and the suspected error. The Examination Cell reviews the record and communicates the outcome.\nKeywords: result discrepancy; correction; examination portal"
+    },
+    {
+      "vector_id": 40,
+      "record_id": "HOS001",
+      "category": "Hostel and Residential Life",
+      "question": "When does hostel room allocation take place?",
+      "answer": "Hostel room allocation is conducted before the start of each academic year. Eligible students receive allocation instructions through their institute email after completing the residential application.",
+      "keywords": "hostel allocation; room; academic year",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: When does hostel room allocation take place?\nAnswer: Hostel room allocation is conducted before the start of each academic year. Eligible students receive allocation instructions through their institute email after completing the residential application.\nKeywords: hostel allocation; room; academic year"
+    },
+    {
+      "vector_id": 41,
+      "record_id": "HOS002",
+      "category": "Hostel and Residential Life",
+      "question": "Are first-year students eligible for hostel accommodation?",
+      "answer": "First-year students may apply for hostel accommodation. Allocation depends on available capacity, application completion, and the residential-life policy for that admission cycle.",
+      "keywords": "first year; hostel eligibility; accommodation",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Are first-year students eligible for hostel accommodation?\nAnswer: First-year students may apply for hostel accommodation. Allocation depends on available capacity, application completion, and the residential-life policy for that admission cycle.\nKeywords: first year; hostel eligibility; accommodation"
+    },
+    {
+      "vector_id": 42,
+      "record_id": "HOS003",
+      "category": "Hostel and Residential Life",
+      "question": "What are the standard hostel check-in documents?",
+      "answer": "Students must present their institute admission or enrolment confirmation, valid photo identification, hostel allotment confirmation, and any health or emergency-contact forms requested in the check-in instructions.",
+      "keywords": "hostel check in; documents; allotment",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: What are the standard hostel check-in documents?\nAnswer: Students must present their institute admission or enrolment confirmation, valid photo identification, hostel allotment confirmation, and any health or emergency-contact forms requested in the check-in instructions.\nKeywords: hostel check in; documents; allotment"
+    },
+    {
+      "vector_id": 43,
+      "record_id": "HOS004",
+      "category": "Hostel and Residential Life",
+      "question": "What are the hostel gate timings?",
+      "answer": "The residential gates close at 10:00 PM on regular weekdays and Sundays. Students requiring late entry must obtain prior approval from the residential warden.",
+      "keywords": "hostel timings; 10 PM; late entry",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: What are the hostel gate timings?\nAnswer: The residential gates close at 10:00 PM on regular weekdays and Sundays. Students requiring late entry must obtain prior approval from the residential warden.\nKeywords: hostel timings; 10 PM; late entry"
+    },
+    {
+      "vector_id": 44,
+      "record_id": "HOS005",
+      "category": "Hostel and Residential Life",
+      "question": "Can students request a change of hostel room?",
+      "answer": "Students may submit a room-change request to the residential warden with the reason for the request. Changes are subject to availability and approval; students must not change rooms independently.",
+      "keywords": "room change; warden; hostel",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Can students request a change of hostel room?\nAnswer: Students may submit a room-change request to the residential warden with the reason for the request. Changes are subject to availability and approval; students must not change rooms independently.\nKeywords: room change; warden; hostel"
+    },
+    {
+      "vector_id": 45,
+      "record_id": "HOS006",
+      "category": "Hostel and Residential Life",
+      "question": "Are meals included in hostel accommodation charges?",
+      "answer": "Dining charges are billed separately from the basic hostel accommodation charge. The current dining plan options and rates are provided in the residential-life fee schedule.",
+      "keywords": "meals; dining charges; hostel",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Are meals included in hostel accommodation charges?\nAnswer: Dining charges are billed separately from the basic hostel accommodation charge. The current dining plan options and rates are provided in the residential-life fee schedule.\nKeywords: meals; dining charges; hostel"
+    },
+    {
+      "vector_id": 46,
+      "record_id": "HOS007",
+      "category": "Hostel and Residential Life",
+      "question": "Can visitors enter student residential blocks?",
+      "answer": "Visitors must register at the residential reception and follow visitor hours and access rules. Visitors are not permitted inside student rooms unless an explicit exception is approved by the residential administration.",
+      "keywords": "visitors; residential blocks; visitor policy",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Can visitors enter student residential blocks?\nAnswer: Visitors must register at the residential reception and follow visitor hours and access rules. Visitors are not permitted inside student rooms unless an explicit exception is approved by the residential administration.\nKeywords: visitors; residential blocks; visitor policy"
+    },
+    {
+      "vector_id": 47,
+      "record_id": "HOS008",
+      "category": "Hostel and Residential Life",
+      "question": "Who should students contact for hostel maintenance?",
+      "answer": "Students should log a maintenance request through the Residential Services section of the student portal. Urgent safety issues should be reported immediately to the hostel reception or warden.",
+      "keywords": "hostel maintenance; repair; warden",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Who should students contact for hostel maintenance?\nAnswer: Students should log a maintenance request through the Residential Services section of the student portal. Urgent safety issues should be reported immediately to the hostel reception or warden.\nKeywords: hostel maintenance; repair; warden"
+    },
+    {
+      "vector_id": 48,
+      "record_id": "HOS009",
+      "category": "Hostel and Residential Life",
+      "question": "Is Wi-Fi available in the hostels?",
+      "answer": "Institute-managed Wi-Fi is available in common residential areas and student rooms, subject to network coverage and the acceptable-use policy.",
+      "keywords": "hostel Wi-Fi; internet; network",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Is Wi-Fi available in the hostels?\nAnswer: Institute-managed Wi-Fi is available in common residential areas and student rooms, subject to network coverage and the acceptable-use policy.\nKeywords: hostel Wi-Fi; internet; network"
+    },
+    {
+      "vector_id": 49,
+      "record_id": "HOS010",
+      "category": "Hostel and Residential Life",
+      "question": "Can a student leave the hostel overnight?",
+      "answer": "Students must submit an overnight leave request in the residential portal and receive approval from the warden before leaving. Emergency leave should be reported to the warden as soon as possible.",
+      "keywords": "overnight leave; warden; permission",
+      "page_content": "Category: Hostel and Residential Life\nQuestion: Can a student leave the hostel overnight?\nAnswer: Students must submit an overnight leave request in the residential portal and receive approval from the warden before leaving. Emergency leave should be reported to the warden as soon as possible.\nKeywords: overnight leave; warden; permission"
+    },
+    {
+      "vector_id": 50,
+      "record_id": "LIB001",
+      "category": "Library",
+      "question": "What are the central library opening hours?",
+      "answer": "During teaching weeks, the central library is open from 8:00 AM to 10:00 PM Monday through Saturday. Sunday and holiday hours are announced separately.",
+      "keywords": "library hours; 8 AM; 10 PM",
+      "page_content": "Category: Library\nQuestion: What are the central library opening hours?\nAnswer: During teaching weeks, the central library is open from 8:00 AM to 10:00 PM Monday through Saturday. Sunday and holiday hours are announced separately.\nKeywords: library hours; 8 AM; 10 PM"
+    },
+    {
+      "vector_id": 51,
+      "record_id": "LIB002",
+      "category": "Library",
+      "question": "How many books can an undergraduate borrow?",
+      "answer": "An undergraduate student may borrow up to four books at a time for a standard loan period of fourteen days, unless an item has a different borrowing category.",
+      "keywords": "book limit; four books; loan period",
+      "page_content": "Category: Library\nQuestion: How many books can an undergraduate borrow?\nAnswer: An undergraduate student may borrow up to four books at a time for a standard loan period of fourteen days, unless an item has a different borrowing category.\nKeywords: book limit; four books; loan period"
+    },
+    {
+      "vector_id": 52,
+      "record_id": "LIB003",
+      "category": "Library",
+      "question": "Can students renew borrowed books?",
+      "answer": "Eligible books may be renewed once through the library catalogue if no other user has placed a reservation and the account has no borrowing restriction.",
+      "keywords": "book renewal; library catalogue; reservation",
+      "page_content": "Category: Library\nQuestion: Can students renew borrowed books?\nAnswer: Eligible books may be renewed once through the library catalogue if no other user has placed a reservation and the account has no borrowing restriction.\nKeywords: book renewal; library catalogue; reservation"
+    },
+    {
+      "vector_id": 53,
+      "record_id": "LIB004",
+      "category": "Library",
+      "question": "What is the fine for returning a book late?",
+      "answer": "The library's current overdue charge is ₹2 per book per calendar day. Charges may differ for special collections or short-loan items, as shown in the catalogue.",
+      "keywords": "overdue fine; two rupees; library",
+      "page_content": "Category: Library\nQuestion: What is the fine for returning a book late?\nAnswer: The library's current overdue charge is ₹2 per book per calendar day. Charges may differ for special collections or short-loan items, as shown in the catalogue.\nKeywords: overdue fine; two rupees; library"
+    },
+    {
+      "vector_id": 54,
+      "record_id": "LIB005",
+      "category": "Library",
+      "question": "How can students access online journals?",
+      "answer": "Students can access subscribed online journals through the library portal using their institute credentials. Off-campus access may require the institute's remote-access sign-in.",
+      "keywords": "online journals; e-resources; remote access",
+      "page_content": "Category: Library\nQuestion: How can students access online journals?\nAnswer: Students can access subscribed online journals through the library portal using their institute credentials. Off-campus access may require the institute's remote-access sign-in.\nKeywords: online journals; e-resources; remote access"
+    },
+    {
+      "vector_id": 55,
+      "record_id": "LIB006",
+      "category": "Library",
+      "question": "Can alumni use the central library?",
+      "answer": "Alumni may apply for a library visitor membership through the Library Services Desk. Access rights and borrowing privileges depend on the membership category approved by the library.",
+      "keywords": "alumni; library membership; visitor",
+      "page_content": "Category: Library\nQuestion: Can alumni use the central library?\nAnswer: Alumni may apply for a library visitor membership through the Library Services Desk. Access rights and borrowing privileges depend on the membership category approved by the library.\nKeywords: alumni; library membership; visitor"
+    },
+    {
+      "vector_id": 56,
+      "record_id": "LIB007",
+      "category": "Library",
+      "question": "How can a student suggest a new book?",
+      "answer": "Students can submit a book recommendation through the library catalogue's Suggest a Purchase option or contact the acquisitions desk.",
+      "keywords": "book suggestion; purchase; acquisitions",
+      "page_content": "Category: Library\nQuestion: How can a student suggest a new book?\nAnswer: Students can submit a book recommendation through the library catalogue's Suggest a Purchase option or contact the acquisitions desk.\nKeywords: book suggestion; purchase; acquisitions"
+    },
+    {
+      "vector_id": 57,
+      "record_id": "LIB008",
+      "category": "Library",
+      "question": "Are group study rooms available?",
+      "answer": "Yes. Group study rooms can be reserved by currently enrolled students through the library room-booking page. Reservations are subject to room capacity and availability.",
+      "keywords": "group study; room booking; library",
+      "page_content": "Category: Library\nQuestion: Are group study rooms available?\nAnswer: Yes. Group study rooms can be reserved by currently enrolled students through the library room-booking page. Reservations are subject to room capacity and availability.\nKeywords: group study; room booking; library"
+    },
+    {
+      "vector_id": 58,
+      "record_id": "LIB009",
+      "category": "Library",
+      "question": "What should I do if my library account is blocked?",
+      "answer": "Contact the Library Services Desk to check for overdue items, unpaid charges, or account-verification issues. The desk can explain the steps required to restore borrowing access.",
+      "keywords": "blocked account; library; borrowing",
+      "page_content": "Category: Library\nQuestion: What should I do if my library account is blocked?\nAnswer: Contact the Library Services Desk to check for overdue items, unpaid charges, or account-verification issues. The desk can explain the steps required to restore borrowing access.\nKeywords: blocked account; library; borrowing"
+    },
+    {
+      "vector_id": 59,
+      "record_id": "LIB010",
+      "category": "Library",
+      "question": "Can students use personal laptops in the library?",
+      "answer": "Students may use personal laptops in designated reading areas and group study rooms. They must follow the library's noise, power-safety, and acceptable-use rules.",
+      "keywords": "laptop; library; reading area",
+      "page_content": "Category: Library\nQuestion: Can students use personal laptops in the library?\nAnswer: Students may use personal laptops in designated reading areas and group study rooms. They must follow the library's noise, power-safety, and acceptable-use rules.\nKeywords: laptop; library; reading area"
+    },
+    {
+      "vector_id": 60,
+      "record_id": "PLC001",
+      "category": "Placements and Careers",
+      "question": "Does the institute have a placement and career development office?",
+      "answer": "Yes. The Career Development and Placement Office coordinates career guidance, employer engagement, placement activities, and selected internship programmes.",
+      "keywords": "placement office; career development; internships",
+      "page_content": "Category: Placements and Careers\nQuestion: Does the institute have a placement and career development office?\nAnswer: Yes. The Career Development and Placement Office coordinates career guidance, employer engagement, placement activities, and selected internship programmes.\nKeywords: placement office; career development; internships"
+    },
+    {
+      "vector_id": 61,
+      "record_id": "PLC002",
+      "category": "Placements and Careers",
+      "question": "Are all students automatically eligible for campus placements?",
+      "answer": "No. Placement eligibility depends on the employer's criteria and the institute's placement policy, which may include academic performance, active backlogs, attendance, and conduct requirements.",
+      "keywords": "placement eligibility; employer criteria; backlogs",
+      "page_content": "Category: Placements and Careers\nQuestion: Are all students automatically eligible for campus placements?\nAnswer: No. Placement eligibility depends on the employer's criteria and the institute's placement policy, which may include academic performance, active backlogs, attendance, and conduct requirements.\nKeywords: placement eligibility; employer criteria; backlogs"
+    },
+    {
+      "vector_id": 62,
+      "record_id": "PLC003",
+      "category": "Placements and Careers",
+      "question": "Where are placement announcements published?",
+      "answer": "Verified placement announcements are shared through the student placement portal and official institute email. Students should rely on these channels for deadlines and registration instructions.",
+      "keywords": "placement announcements; portal; email",
+      "page_content": "Category: Placements and Careers\nQuestion: Where are placement announcements published?\nAnswer: Verified placement announcements are shared through the student placement portal and official institute email. Students should rely on these channels for deadlines and registration instructions.\nKeywords: placement announcements; portal; email"
+    },
+    {
+      "vector_id": 63,
+      "record_id": "PLC004",
+      "category": "Placements and Careers",
+      "question": "Can students apply for internships independently?",
+      "answer": "Students may pursue external internships independently, but they must follow the institute's internship approval, documentation, and academic-credit process where applicable.",
+      "keywords": "external internship; approval; documentation",
+      "page_content": "Category: Placements and Careers\nQuestion: Can students apply for internships independently?\nAnswer: Students may pursue external internships independently, but they must follow the institute's internship approval, documentation, and academic-credit process where applicable.\nKeywords: external internship; approval; documentation"
+    },
+    {
+      "vector_id": 64,
+      "record_id": "PLC005",
+      "category": "Placements and Careers",
+      "question": "Does the placement office guarantee a job offer?",
+      "answer": "No. The placement office facilitates opportunities and preparation but does not guarantee an interview, selection, internship, or job offer.",
+      "keywords": "job guarantee; placement office; selection",
+      "page_content": "Category: Placements and Careers\nQuestion: Does the placement office guarantee a job offer?\nAnswer: No. The placement office facilitates opportunities and preparation but does not guarantee an interview, selection, internship, or job offer.\nKeywords: job guarantee; placement office; selection"
+    },
+    {
+      "vector_id": 65,
+      "record_id": "PLC006",
+      "category": "Placements and Careers",
+      "question": "Can a student attend interviews for multiple companies?",
+      "answer": "Students may participate in multiple recruitment processes subject to the placement policy and any offer-acceptance or slot restrictions communicated for that recruitment cycle.",
+      "keywords": "multiple companies; interviews; placement policy",
+      "page_content": "Category: Placements and Careers\nQuestion: Can a student attend interviews for multiple companies?\nAnswer: Students may participate in multiple recruitment processes subject to the placement policy and any offer-acceptance or slot restrictions communicated for that recruitment cycle.\nKeywords: multiple companies; interviews; placement policy"
+    },
+    {
+      "vector_id": 66,
+      "record_id": "PLC007",
+      "category": "Placements and Careers",
+      "question": "What career preparation services are available?",
+      "answer": "The office organizes resume reviews, aptitude preparation sessions, mock interviews, career talks, and employer interaction events according to the published activity calendar.",
+      "keywords": "resume; mock interview; career preparation",
+      "page_content": "Category: Placements and Careers\nQuestion: What career preparation services are available?\nAnswer: The office organizes resume reviews, aptitude preparation sessions, mock interviews, career talks, and employer interaction events according to the published activity calendar.\nKeywords: resume; mock interview; career preparation"
+    },
+    {
+      "vector_id": 67,
+      "record_id": "PLC008",
+      "category": "Placements and Careers",
+      "question": "How can a company contact the placement office?",
+      "answer": "Employers can contact the Career Development and Placement Office at careers@northstar.example to discuss recruitment partnerships and campus engagement.",
+      "keywords": "employer contact; placement email; recruitment",
+      "page_content": "Category: Placements and Careers\nQuestion: How can a company contact the placement office?\nAnswer: Employers can contact the Career Development and Placement Office at careers@northstar.example to discuss recruitment partnerships and campus engagement.\nKeywords: employer contact; placement email; recruitment"
+    },
+    {
+      "vector_id": 68,
+      "record_id": "PLC009",
+      "category": "Placements and Careers",
+      "question": "Are placement statistics published?",
+      "answer": "The institute publishes an annual career outcomes summary when the reporting cycle is complete. The summary identifies its reporting period and methodology; students should consult the latest official publication.",
+      "keywords": "placement statistics; annual report; outcomes",
+      "page_content": "Category: Placements and Careers\nQuestion: Are placement statistics published?\nAnswer: The institute publishes an annual career outcomes summary when the reporting cycle is complete. The summary identifies its reporting period and methodology; students should consult the latest official publication.\nKeywords: placement statistics; annual report; outcomes"
+    },
+    {
+      "vector_id": 69,
+      "record_id": "PLC010",
+      "category": "Placements and Careers",
+      "question": "Can students reject an offer and continue participating in placements?",
+      "answer": "Offer-decline and further-participation rules depend on the placement policy and recruitment stage. Students should review the current policy or obtain written clarification from the placement office before declining an offer.",
+      "keywords": "reject offer; placement rules; offer policy",
+      "page_content": "Category: Placements and Careers\nQuestion: Can students reject an offer and continue participating in placements?\nAnswer: Offer-decline and further-participation rules depend on the placement policy and recruitment stage. Students should review the current policy or obtain written clarification from the placement office before declining an offer.\nKeywords: reject offer; placement rules; offer policy"
+    },
+    {
+      "vector_id": 70,
+      "record_id": "STU001",
+      "category": "Student Support",
+      "question": "Where can students seek personal counselling?",
+      "answer": "Students can request a confidential appointment with the Student Wellness Centre through the student portal or by emailing wellness@northstar.example. Emergency support instructions are posted on the centre's page.",
+      "keywords": "counselling; wellness; appointment",
+      "page_content": "Category: Student Support\nQuestion: Where can students seek personal counselling?\nAnswer: Students can request a confidential appointment with the Student Wellness Centre through the student portal or by emailing wellness@northstar.example. Emergency support instructions are posted on the centre's page.\nKeywords: counselling; wellness; appointment"
+    },
+    {
+      "vector_id": 71,
+      "record_id": "STU002",
+      "category": "Student Support",
+      "question": "How can a student report a campus safety concern?",
+      "answer": "Students should contact Campus Security immediately for urgent safety concerns. Non-urgent reports can be submitted through the Safety and Support form in the student portal.",
+      "keywords": "campus safety; security; report",
+      "page_content": "Category: Student Support\nQuestion: How can a student report a campus safety concern?\nAnswer: Students should contact Campus Security immediately for urgent safety concerns. Non-urgent reports can be submitted through the Safety and Support form in the student portal.\nKeywords: campus safety; security; report"
+    },
+    {
+      "vector_id": 72,
+      "record_id": "STU003",
+      "category": "Student Support",
+      "question": "Is there support for students with disabilities?",
+      "answer": "The Accessibility Support Office reviews accommodation requests and coordinates reasonable academic or campus-access adjustments. Students should submit supporting documentation through the accessibility portal.",
+      "keywords": "disability support; accessibility; accommodations",
+      "page_content": "Category: Student Support\nQuestion: Is there support for students with disabilities?\nAnswer: The Accessibility Support Office reviews accommodation requests and coordinates reasonable academic or campus-access adjustments. Students should submit supporting documentation through the accessibility portal.\nKeywords: disability support; accessibility; accommodations"
+    },
+    {
+      "vector_id": 73,
+      "record_id": "STU004",
+      "category": "Student Support",
+      "question": "How can students replace a lost identity card?",
+      "answer": "Students can report a lost card and request a replacement through the Student Services portal. The previous card is deactivated after the loss report is verified.",
+      "keywords": "lost ID; replacement; student services",
+      "page_content": "Category: Student Support\nQuestion: How can students replace a lost identity card?\nAnswer: Students can report a lost card and request a replacement through the Student Services portal. The previous card is deactivated after the loss report is verified.\nKeywords: lost ID; replacement; student services"
+    },
+    {
+      "vector_id": 74,
+      "record_id": "STU005",
+      "category": "Student Support",
+      "question": "Where can students raise a general grievance?",
+      "answer": "Students can submit a grievance through the Student Grievance Portal. The submission receives a reference number that can be used to track its status.",
+      "keywords": "grievance; complaint; portal",
+      "page_content": "Category: Student Support\nQuestion: Where can students raise a general grievance?\nAnswer: Students can submit a grievance through the Student Grievance Portal. The submission receives a reference number that can be used to track its status.\nKeywords: grievance; complaint; portal"
+    },
+    {
+      "vector_id": 75,
+      "record_id": "STU006",
+      "category": "Student Support",
+      "question": "Is first-aid assistance available on campus?",
+      "answer": "A campus health desk provides first-aid assistance during its posted operating hours. For urgent emergencies, students should contact Campus Security using the emergency number displayed on campus noticeboards.",
+      "keywords": "first aid; health desk; emergency",
+      "page_content": "Category: Student Support\nQuestion: Is first-aid assistance available on campus?\nAnswer: A campus health desk provides first-aid assistance during its posted operating hours. For urgent emergencies, students should contact Campus Security using the emergency number displayed on campus noticeboards.\nKeywords: first aid; health desk; emergency"
+    },
+    {
+      "vector_id": 76,
+      "record_id": "STU007",
+      "category": "Student Support",
+      "question": "How can students update their emergency contact details?",
+      "answer": "Students can update emergency contact information in the Student Profile section of the portal. Changes may require verification by Student Services.",
+      "keywords": "emergency contact; profile; update",
+      "page_content": "Category: Student Support\nQuestion: How can students update their emergency contact details?\nAnswer: Students can update emergency contact information in the Student Profile section of the portal. Changes may require verification by Student Services.\nKeywords: emergency contact; profile; update"
+    },
+    {
+      "vector_id": 77,
+      "record_id": "STU008",
+      "category": "Student Support",
+      "question": "Are student clubs officially recognized?",
+      "answer": "Student clubs may apply for recognition through the Office of Student Engagement. Recognized clubs must have a faculty advisor and comply with the institute's event and finance procedures.",
+      "keywords": "student clubs; recognition; faculty advisor",
+      "page_content": "Category: Student Support\nQuestion: Are student clubs officially recognized?\nAnswer: Student clubs may apply for recognition through the Office of Student Engagement. Recognized clubs must have a faculty advisor and comply with the institute's event and finance procedures.\nKeywords: student clubs; recognition; faculty advisor"
+    },
+    {
+      "vector_id": 78,
+      "record_id": "STU009",
+      "category": "Student Support",
+      "question": "How can students book a sports facility?",
+      "answer": "Students can reserve eligible sports facilities through the Campus Life booking portal. Some facilities require approval from the Sports Office or supervision by an authorized staff member.",
+      "keywords": "sports facility; booking; campus life",
+      "page_content": "Category: Student Support\nQuestion: How can students book a sports facility?\nAnswer: Students can reserve eligible sports facilities through the Campus Life booking portal. Some facilities require approval from the Sports Office or supervision by an authorized staff member.\nKeywords: sports facility; booking; campus life"
+    },
+    {
+      "vector_id": 79,
+      "record_id": "STU010",
+      "category": "Student Support",
+      "question": "Where can students find the campus emergency contacts?",
+      "answer": "The current emergency contact directory is available in the Safety section of the student portal and on noticeboards at major campus buildings.",
+      "keywords": "emergency contacts; safety; directory",
+      "page_content": "Category: Student Support\nQuestion: Where can students find the campus emergency contacts?\nAnswer: The current emergency contact directory is available in the Safety section of the student portal and on noticeboards at major campus buildings.\nKeywords: emergency contacts; safety; directory"
+    },
+    {
+      "vector_id": 80,
+      "record_id": "CMP001",
+      "category": "Campus Facilities",
+      "question": "Is campus Wi-Fi available to all enrolled students?",
+      "answer": "Enrolled students can connect to the campus Wi-Fi network using their institute credentials. Network use is governed by the acceptable-use policy and may be monitored for security.",
+      "keywords": "campus Wi-Fi; student credentials; internet",
+      "page_content": "Category: Campus Facilities\nQuestion: Is campus Wi-Fi available to all enrolled students?\nAnswer: Enrolled students can connect to the campus Wi-Fi network using their institute credentials. Network use is governed by the acceptable-use policy and may be monitored for security.\nKeywords: campus Wi-Fi; student credentials; internet"
+    },
+    {
+      "vector_id": 81,
+      "record_id": "CMP002",
+      "category": "Campus Facilities",
+      "question": "What are the campus shuttle operating hours?",
+      "answer": "The campus shuttle normally operates from 7:00 AM to 8:00 PM on teaching days. Route-specific schedules and holiday changes are published by Transport Services.",
+      "keywords": "shuttle; transport; operating hours",
+      "page_content": "Category: Campus Facilities\nQuestion: What are the campus shuttle operating hours?\nAnswer: The campus shuttle normally operates from 7:00 AM to 8:00 PM on teaching days. Route-specific schedules and holiday changes are published by Transport Services.\nKeywords: shuttle; transport; operating hours"
+    },
+    {
+      "vector_id": 82,
+      "record_id": "CMP003",
+      "category": "Campus Facilities",
+      "question": "Is parking available for students?",
+      "answer": "Limited two-wheeler and four-wheeler parking is available in designated areas. Students must register their vehicle with Campus Security and display the issued parking permit.",
+      "keywords": "parking; vehicle; permit",
+      "page_content": "Category: Campus Facilities\nQuestion: Is parking available for students?\nAnswer: Limited two-wheeler and four-wheeler parking is available in designated areas. Students must register their vehicle with Campus Security and display the issued parking permit.\nKeywords: parking; vehicle; permit"
+    },
+    {
+      "vector_id": 83,
+      "record_id": "CMP004",
+      "category": "Campus Facilities",
+      "question": "Can students use the computer laboratories outside class hours?",
+      "answer": "Students may use designated open-access computer laboratories during the hours published by the IT Services Office. Access may be restricted during maintenance or scheduled examinations.",
+      "keywords": "computer lab; open access; IT services",
+      "page_content": "Category: Campus Facilities\nQuestion: Can students use the computer laboratories outside class hours?\nAnswer: Students may use designated open-access computer laboratories during the hours published by the IT Services Office. Access may be restricted during maintenance or scheduled examinations.\nKeywords: computer lab; open access; IT services"
+    },
+    {
+      "vector_id": 84,
+      "record_id": "CMP005",
+      "category": "Campus Facilities",
+      "question": "Where is the campus cafeteria located?",
+      "answer": "The main cafeteria is located beside the Student Activity Centre. Additional food counters may operate in academic blocks according to their posted schedules.",
+      "keywords": "cafeteria; food; student activity centre",
+      "page_content": "Category: Campus Facilities\nQuestion: Where is the campus cafeteria located?\nAnswer: The main cafeteria is located beside the Student Activity Centre. Additional food counters may operate in academic blocks according to their posted schedules.\nKeywords: cafeteria; food; student activity centre"
+    },
+    {
+      "vector_id": 85,
+      "record_id": "CMP006",
+      "category": "Campus Facilities",
+      "question": "How can students report a damaged classroom facility?",
+      "answer": "Students or faculty can report damaged classroom equipment through the Facilities Helpdesk form in the student portal, including the building, room number, and issue description.",
+      "keywords": "classroom; damaged equipment; facilities helpdesk",
+      "page_content": "Category: Campus Facilities\nQuestion: How can students report a damaged classroom facility?\nAnswer: Students or faculty can report damaged classroom equipment through the Facilities Helpdesk form in the student portal, including the building, room number, and issue description.\nKeywords: classroom; damaged equipment; facilities helpdesk"
+    },
+    {
+      "vector_id": 86,
+      "record_id": "CMP007",
+      "category": "Campus Facilities",
+      "question": "Are campus buildings accessible by wheelchair?",
+      "answer": "The institute identifies accessible entrances, lifts, and routes in its campus accessibility map. Students who need route assistance can contact the Accessibility Support Office.",
+      "keywords": "wheelchair; accessible buildings; campus map",
+      "page_content": "Category: Campus Facilities\nQuestion: Are campus buildings accessible by wheelchair?\nAnswer: The institute identifies accessible entrances, lifts, and routes in its campus accessibility map. Students who need route assistance can contact the Accessibility Support Office.\nKeywords: wheelchair; accessible buildings; campus map"
+    },
+    {
+      "vector_id": 87,
+      "record_id": "CMP008",
+      "category": "Campus Facilities",
+      "question": "Can students book an auditorium for an event?",
+      "answer": "Recognized student organizations and departments may request an auditorium through the Events and Facilities portal. Booking requires approval and confirmation of event arrangements.",
+      "keywords": "auditorium; event booking; facilities",
+      "page_content": "Category: Campus Facilities\nQuestion: Can students book an auditorium for an event?\nAnswer: Recognized student organizations and departments may request an auditorium through the Events and Facilities portal. Booking requires approval and confirmation of event arrangements.\nKeywords: auditorium; event booking; facilities"
+    },
+    {
+      "vector_id": 88,
+      "record_id": "CMP009",
+      "category": "Campus Facilities",
+      "question": "Is there an ATM on campus?",
+      "answer": "An ATM is located in the Student Services complex. Availability is subject to the bank's operating status and maintenance schedule.",
+      "keywords": "ATM; banking; student services",
+      "page_content": "Category: Campus Facilities\nQuestion: Is there an ATM on campus?\nAnswer: An ATM is located in the Student Services complex. Availability is subject to the bank's operating status and maintenance schedule.\nKeywords: ATM; banking; student services"
+    },
+    {
+      "vector_id": 89,
+      "record_id": "CMP010",
+      "category": "Campus Facilities",
+      "question": "Where can students find lost property?",
+      "answer": "Found items should be handed to the Campus Security desk. Students can enquire about lost property at the Security Office with a description and proof of ownership.",
+      "keywords": "lost property; lost and found; security",
+      "page_content": "Category: Campus Facilities\nQuestion: Where can students find lost property?\nAnswer: Found items should be handed to the Campus Security desk. Students can enquire about lost property at the Security Office with a description and proof of ownership.\nKeywords: lost property; lost and found; security"
+    },
+    {
+      "vector_id": 90,
+      "record_id": "IT001",
+      "category": "IT Services",
+      "question": "How do students reset their institute email password?",
+      "answer": "Students can use the Password Assistance link on the institute sign-in page. If self-service recovery fails, they should raise a ticket with the IT Helpdesk after identity verification.",
+      "keywords": "email password; reset; IT helpdesk",
+      "page_content": "Category: IT Services\nQuestion: How do students reset their institute email password?\nAnswer: Students can use the Password Assistance link on the institute sign-in page. If self-service recovery fails, they should raise a ticket with the IT Helpdesk after identity verification.\nKeywords: email password; reset; IT helpdesk"
+    },
+    {
+      "vector_id": 91,
+      "record_id": "IT002",
+      "category": "IT Services",
+      "question": "What should I do if the student portal is unavailable?",
+      "answer": "Check the institute status notice first. If no outage is posted, try signing in again after clearing the browser cache; persistent issues should be reported to the IT Helpdesk with a screenshot and timestamp.",
+      "keywords": "portal unavailable; outage; IT support",
+      "page_content": "Category: IT Services\nQuestion: What should I do if the student portal is unavailable?\nAnswer: Check the institute status notice first. If no outage is posted, try signing in again after clearing the browser cache; persistent issues should be reported to the IT Helpdesk with a screenshot and timestamp.\nKeywords: portal unavailable; outage; IT support"
+    },
+    {
+      "vector_id": 92,
+      "record_id": "IT003",
+      "category": "IT Services",
+      "question": "Can students install licensed software on personal devices?",
+      "answer": "Students may access software listed in the institute's student software catalogue, subject to each vendor licence and the institute's usage conditions. Not all campus licences permit personal-device installation.",
+      "keywords": "licensed software; student catalogue; licence",
+      "page_content": "Category: IT Services\nQuestion: Can students install licensed software on personal devices?\nAnswer: Students may access software listed in the institute's student software catalogue, subject to each vendor licence and the institute's usage conditions. Not all campus licences permit personal-device installation.\nKeywords: licensed software; student catalogue; licence"
+    },
+    {
+      "vector_id": 93,
+      "record_id": "IT004",
+      "category": "IT Services",
+      "question": "How can students connect to the campus Wi-Fi for the first time?",
+      "answer": "Select the Northstar-Student network and sign in with the institute username and password when prompted. Device-specific setup instructions are available in the IT Helpdesk knowledge base.",
+      "keywords": "Wi-Fi setup; Northstar-Student; login",
+      "page_content": "Category: IT Services\nQuestion: How can students connect to the campus Wi-Fi for the first time?\nAnswer: Select the Northstar-Student network and sign in with the institute username and password when prompted. Device-specific setup instructions are available in the IT Helpdesk knowledge base.\nKeywords: Wi-Fi setup; Northstar-Student; login"
+    },
+    {
+      "vector_id": 94,
+      "record_id": "IT005",
+      "category": "IT Services",
+      "question": "How do I report a suspected phishing email?",
+      "answer": "Do not click links or open attachments. Forward the suspicious message as an attachment to security@northstar.example and report it using the Phishing Report option in the email client.",
+      "keywords": "phishing; cybersecurity; report",
+      "page_content": "Category: IT Services\nQuestion: How do I report a suspected phishing email?\nAnswer: Do not click links or open attachments. Forward the suspicious message as an attachment to security@northstar.example and report it using the Phishing Report option in the email client.\nKeywords: phishing; cybersecurity; report"
+    },
+    {
+      "vector_id": 95,
+      "record_id": "IT006",
+      "category": "IT Services",
+      "question": "Does the institute provide cloud storage to students?",
+      "answer": "Students receive access to the cloud-storage service listed in the current student IT benefits catalogue. Storage limits and retention rules are defined by the service terms.",
+      "keywords": "cloud storage; student IT; storage limit",
+      "page_content": "Category: IT Services\nQuestion: Does the institute provide cloud storage to students?\nAnswer: Students receive access to the cloud-storage service listed in the current student IT benefits catalogue. Storage limits and retention rules are defined by the service terms.\nKeywords: cloud storage; student IT; storage limit"
+    },
+    {
+      "vector_id": 96,
+      "record_id": "IT007",
+      "category": "IT Services",
+      "question": "Can students use personal devices during lectures?",
+      "answer": "Personal devices may be used for learning activities when permitted by the instructor. Recording, photographing, or transmitting class content requires the relevant permission and must follow institute policy.",
+      "keywords": "personal devices; lecture; recording",
+      "page_content": "Category: IT Services\nQuestion: Can students use personal devices during lectures?\nAnswer: Personal devices may be used for learning activities when permitted by the instructor. Recording, photographing, or transmitting class content requires the relevant permission and must follow institute policy.\nKeywords: personal devices; lecture; recording"
+    },
+    {
+      "vector_id": 97,
+      "record_id": "IT008",
+      "category": "IT Services",
+      "question": "What information should an IT support ticket include?",
+      "answer": "An IT ticket should include the affected service, a concise description, the time the issue occurred, relevant screenshots, and a contact method. Never include passwords or authentication codes.",
+      "keywords": "IT ticket; support; screenshots",
+      "page_content": "Category: IT Services\nQuestion: What information should an IT support ticket include?\nAnswer: An IT ticket should include the affected service, a concise description, the time the issue occurred, relevant screenshots, and a contact method. Never include passwords or authentication codes.\nKeywords: IT ticket; support; screenshots"
+    },
+    {
+      "vector_id": 98,
+      "record_id": "IT009",
+      "category": "IT Services",
+      "question": "How can a student access the learning management system?",
+      "answer": "Students can open the Learning Management System link from the student portal and sign in using institute credentials. Course access appears after the instructor publishes the course space.",
+      "keywords": "LMS; learning management; course access",
+      "page_content": "Category: IT Services\nQuestion: How can a student access the learning management system?\nAnswer: Students can open the Learning Management System link from the student portal and sign in using institute credentials. Course access appears after the instructor publishes the course space.\nKeywords: LMS; learning management; course access"
+    },
+    {
+      "vector_id": 99,
+      "record_id": "IT010",
+      "category": "IT Services",
+      "question": "Who should be contacted about a suspected account compromise?",
+      "answer": "Students should immediately contact the IT Helpdesk and the Information Security Office, change their password using the official recovery page, and follow the account-security instructions.",
+      "keywords": "account compromised; security; IT helpdesk",
+      "page_content": "Category: IT Services\nQuestion: Who should be contacted about a suspected account compromise?\nAnswer: Students should immediately contact the IT Helpdesk and the Information Security Office, change their password using the official recovery page, and follow the account-security instructions.\nKeywords: account compromised; security; IT helpdesk"
+    }
+  ]
+}
