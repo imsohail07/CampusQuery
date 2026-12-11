@@ -2,6 +2,7 @@
 from __future__ import annotations
 import json
 import os
+import time
 from dataclasses import dataclass
 from typing import Any, Protocol
 
@@ -72,10 +73,15 @@ class GroqAnswerGenerator:
         )
         user_prompt = "CONTEXT (JSON records):\n" + json.dumps(records, ensure_ascii=False) + "\n\nUSER QUESTION:\n" + question.strip()
         try:
+            generation_start = time.perf_counter()
             response = self.client.chat.completions.create(
                 model=self.model,
                 messages=[{"role": "system", "content": system_prompt}, {"role": "user", "content": user_prompt}],
                 temperature=0, max_completion_tokens=500, response_format=self._response_schema())
+            print(
+                f"[PERF] groq_generation={time.perf_counter() - generation_start:.3f}s",
+                flush=True,
+            )
             raw = response.choices[0].message.content
             if not raw:
                 raise AnswerGenerationError("The LLM returned an empty response.")

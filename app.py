@@ -205,8 +205,11 @@ def run_chat_page(chatbot) -> None:
         with st.chat_message("assistant"):
             with st.spinner("Searching the FAQ dataset and preparing an evidence-based answer…"):
                 try:
+                    request_start = time.perf_counter()
                     response = chatbot.ask(clean_prompt)
+                    total_time = time.perf_counter() - request_start
                     st.markdown(response.answer)
+                    st.caption(f"Response generated in {total_time:.2f} seconds")
                     render_sources(response.source_records)
                     if not response.answerable:
                         st.caption("No supporting dataset records were found.")

@@ -1,4 +1,5 @@
 """High-level semantic FAQ retriever."""
+import time
 from pathlib import Path
 from typing import Any
 from src.embeddings import DEFAULT_EMBEDDING_MODEL, EmbeddingService
@@ -18,5 +19,18 @@ class FAQRetriever:
         question = question.strip() if isinstance(question, str) else ""
         if not question:
             raise ValueError("Question cannot be empty.")
+
+        embedding_start = time.perf_counter()
         query_vector = self.embedding_service.encode([question])[0]
-        return self.store.search(query_vector, top_k=top_k)
+        embedding_time = time.perf_counter() - embedding_start
+
+        search_start = time.perf_counter()
+        results = self.store.search(query_vector, top_k=top_k)
+        search_time = time.perf_counter() - search_start
+
+        print(
+            f"[PERF] embedding={embedding_time:.3f}s "
+            f"faiss={search_time:.3f}s",
+            flush=True,
+        )
+        return results
