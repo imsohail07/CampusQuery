@@ -16,6 +16,21 @@ if str(ROOT) not in sys.path:
 
 load_dotenv(ROOT / ".env")
 
+# Streamlit Community Cloud stores credentials in st.secrets rather than .env.
+# Bridge those values into the environment because GroqAnswerGenerator reads
+# GROQ_API_KEY and GROQ_MODEL from os.environ. Local .env remains supported.
+try:
+    cloud_api_key = st.secrets.get("GROQ_API_KEY")
+    cloud_model = st.secrets.get("GROQ_MODEL")
+except Exception:
+    cloud_api_key = None
+    cloud_model = None
+
+if cloud_api_key:
+    os.environ["GROQ_API_KEY"] = str(cloud_api_key)
+if cloud_model:
+    os.environ["GROQ_MODEL"] = str(cloud_model)
+
 from src.answer_generator import AnswerGenerationError, FALLBACK_ANSWER, GroqAnswerGenerator
 from src.chatbot import RAGChatbot
 from src.data_loader import dataset_summary, load_faq_dataset
